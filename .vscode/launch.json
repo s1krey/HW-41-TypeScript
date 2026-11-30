@@ -1,0 +1,18 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "HW-41 TypeScript",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/exercises.js",
+      "outFiles": [
+        "${workspaceFolder}/build/**/*.js"
+      ],
+      "preLaunchTask": "Build HW-41",
+      "skipFiles": [
+        "<node_internals>/**"
+      ]
+    }
+  ]
+}
